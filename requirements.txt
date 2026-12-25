@@ -1,0 +1,6 @@
+# Packages this project imports (versions from the "Super" conda env, Python 3.11)
+torch==2.15.0
+neuraloperator==2.0.0      # imported as "neuralop"
+numpy==2.4.3               # used by torch/matplotlib, and for result tables later
+matplotlib==3.10.8
+ipykernel==7.2.0           # needed to run the notebooks in VS Code
