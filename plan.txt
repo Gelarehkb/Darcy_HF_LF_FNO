@@ -1,0 +1,2 @@
+00_runing the FNO notebook
+01_
